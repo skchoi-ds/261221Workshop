@@ -19,7 +19,7 @@ window.WORKSHOP_DATA = {
       "items": [
         {
           "start": "10:00",
-          "end": "",
+          "end": "13:30",
           "type": "meeting",
           "title": "SIMULIA MP1 Workshop w/최재환 박사님 & Lunch",
           "headcount": 10,
